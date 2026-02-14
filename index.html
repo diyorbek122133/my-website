@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Music Player</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+h1{
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    width:300px;
+    padding:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.6);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+audio{
+    width:100%;
+    margin-top:10px;
+}
+
+footer{
+    margin-top:30px;
+    padding:15px;
+    background:rgba(0,0,0,0.4);
+}
+</style>
+
+</head>
+<body>
+
+<h1>🎧 My Favorite 3 Songs 🎧</h1>
+
+<div class="container">
+
+<!-- 1 -->
+<div class="card">
+<h2>Imagine Dragons - Believer</h2>
+<img src="https://upload.wikimedia.org/wikipedia/en/0/04/ImagineDragonsBeliever.jpg">
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<h2>Alan Walker - Faded</h2>
+<img src="https://upload.wikimedia.org/wikipedia/en/5/5c/AlanWalkerFaded.jpg">
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<h2>Ed Sheeran - Shape of You</h2>
+<img src="https://upload.wikimedia.org/wikipedia/en/4/45/Divide_cover.png">
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+</div>
+
+<footer>
+© 2026 Premium Music Website
+</footer>
+
+</body>
+</html>
